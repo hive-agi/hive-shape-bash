@@ -1,0 +1,11 @@
+{:addon/id           "hive.shape.bash"
+ :addon/kind         :addon
+ :addon/type         :native
+ :addon/init-ns      "hive-shape-bash.bash-init"
+ :addon/init-fn      "addon-ctor"
+ :addon/dependencies #{"hive.shape"}
+ :addon/requires-capabilities #{:shape/lang-tiers}
+ :addon/capabilities #{:shape/lang-tier :health-reporting}
+ :addon/description  "The shell (sh/bash) language tier: functions and the script body as forms, source/. imports, calls and external programs as edges, registered into hive-shape's tier registry, sourced from hive-shape-bash"
+ :addon/maturity :experimental
+ :addon/trust-class :foss}

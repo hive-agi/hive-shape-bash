@@ -1,0 +1,7 @@
+{:project-id "hive-shape-bash"
+ :parent "hive"
+ :description "The bash half of the shape substrate: shell-as-data. A pure-Clojure parser for POSIX sh and bash that yields a spanned AST, and an effects analysis over it (what a command runs, reads, writes, backgrounds and bounds), with script following through a port. Leaf lib: no dependency on hive-carto or any host."
+ :language :clojure
+ :type :library
+ :tags ["hive-shape" "bash" "shell" "parser" "effects" "guard" "leaf-lib"]
+ :carto {:source-roots ["dev" "src" "test"]}}
