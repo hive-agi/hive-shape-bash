@@ -1,5 +1,14 @@
 # hive-shape-bash
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-shape-bash.svg)](https://clojars.org/io.github.hive-agi/hive-shape-bash)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-shape-bash)](https://cljdoc.org/d/io.github.hive-agi/hive-shape-bash/CURRENT)
+[![CI](https://github.com/hive-agi/hive-shape-bash/actions/workflows/staging-gate.yml/badge.svg)](https://github.com/hive-agi/hive-shape-bash/actions/workflows/staging-gate.yml)
+[![License: MIT + No Capture License 1.1](https://img.shields.io/badge/License-MITNC--1.1-blue.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+<!-- /hive-badges -->
+
 Shell as data. A pure-Clojure parser for POSIX sh and bash, and an effects
 analysis over the tree it produces.
 
